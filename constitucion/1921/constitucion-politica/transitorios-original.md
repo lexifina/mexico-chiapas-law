@@ -1,10 +1,11 @@
 ARTICULOS TRANSITORIOS
 Artículo I.- Esta Constitución comenzará a regir el cinco de febrero del año en curso, fecha en que se publicará por bando solemne en todas las poblaciones del Estado.
-Artículo II.- En la misma fecha todos los funcionarios y empleados protestarán el cumplimiento de la nueva Constitución.
+Artículo II.- (DEROGADO, P.O. 9 DE OCTUBRE DE 1990)
 Artículo III.- El actual período constitucional terminará para el Gobernador y los Magistrados al Superior Tribunal de Justicia el último de noviembre de mil novecientos veinticuatro, y para la Legislatura el último de octubre de mil novecientos veintidós.
 Artículo IV.- Por esta sola vez la Legislatura cerrará el primer período de sus sesiones ordinarias el cinco de febrero del presente año.
 Artículo V.- El juicio por Jurados y los jueces menores se establecerán cuando se expida la ley que los reglamente.
-Artículo VI.- El Congreso expedirá, a la mayor brevedad, la ley de responsabilidad de los funcionarios y empleados públicos.
+(REFORMADO, P.O. 9 DE OCTUBRE DE 1990)
+Artículo VI.- Para la renovación del H. Congreso del Estado que entró en funciones el 1° de noviembre de 1988 y de los Ayuntamientos que iniciaron su ejercicio el primero de enero de 1989, las elecciones constitucionales se celebrarán el tercer domingo de agosto de 1991.
 Artículo VII.- En las Delegaciones Municipales funcionarán solamente por este año los Ayuntamientos y Alcaldes ya electos; y, mientras se expide la ley de la materia, estos últimos podrán presentar sus solicitudes de licencia o renuncia, cuando fuere procedente, ante los Ayuntamientos de su jurisdicción.
 Artículo VIII.- Quedan derogadas la Constitución de quince de noviembre de mil ochocientos noventa y tres y las leyes, decretos y reglamentos vigentes, en todo lo que se oponga a la presente Constitución.
 El Ejecutivo dispondrá se imprima, publique y circule.

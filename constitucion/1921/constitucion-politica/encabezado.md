@@ -4,5 +4,3 @@ TIBURCIO FERNANDEZ RUIZ, General de División del Ejército Nacional y Gobernado
 Que la H. XXVIII Legislatura del mismo, ha tenido a bien decretar:
 La XXVIII Legislatura Constitucional del Estado Libre y Soberano de Chiapas, con su carácter de Asamblea Constituyente, en nombre del Pueblo decreta la siguiente:
 CONSTITUCION POLITICA DEL ESTADO DE CHIAPAS
-TITULO PRIMERO
-Del Estado y su Territorio
